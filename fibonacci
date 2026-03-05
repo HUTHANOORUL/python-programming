@@ -1,0 +1,9 @@
+def fact(m):
+    if m==0:
+        return 0
+    elif m==1:
+        return 1 
+    else:
+        return fact(m-1) +fact(m-2)
+n=int(input())
+print (fact(n))
